@@ -1,0 +1,6 @@
+﻿Stage,Time_seconds
+TTL and graph CSV loading,0.296963
+Candidate reading and next-step selection,0.018475
+Final TTL and CSV saving,0.318802
+Total Decision script runtime,0.663904
+Average Decision runtime per task,0.000763

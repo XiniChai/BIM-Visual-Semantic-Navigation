@@ -1,0 +1,1960 @@
+@prefix : <http://www.semanticweb.org/xinichai/ontologies/2026/Bso/> .
+@prefix ns1: <http://www.w3.org/2003/11/swrl#> .
+@prefix ns2: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#> .
+@prefix ns3: <https://w3id.org/bot#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@base <http://www.semanticweb.org/xinichai/ontologies/2026/Bso/> .
+
+<http://www.semanticweb.org/xinichai/ontologies/2026/Bso> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+ns2:isRuleEnabled rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/adjacentTo
+:adjacentTo rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty ;
+            rdf:type owl:SymmetricProperty .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/candidateSpace
+:candidateSpace rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/diagonalAdjacentTo
+:diagonalAdjacentTo rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf :adjacentTo ;
+                    rdf:type owl:SymmetricProperty .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/distanceAtSpace
+:distanceAtSpace rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/distanceForGoal
+:distanceForGoal rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/edgeAdjacentTo
+:edgeAdjacentTo rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf :adjacentTo ;
+                rdf:type owl:SymmetricProperty .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/goalDirectedCandidate
+:goalDirectedCandidate rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf owl:topObjectProperty ;
+                       rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+                       rdfs:range ns3:Building ,
+                                  ns3:Space ,
+                                  ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/goalDirectedCondition
+:goalDirectedCondition rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf owl:topObjectProperty ;
+                       rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+                       rdfs:range ns3:Building ,
+                                  ns3:Space ,
+                                  ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/hasNextStep
+:hasNextStep rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+             rdfs:range ns3:Building ,
+                        ns3:Space ,
+                        ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/hasPreviousLocation
+:hasPreviousLocation rdf:type owl:ObjectProperty ;
+                     rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+                     rdfs:range ns3:Building ,
+                                ns3:Space ,
+                                ns3:Zone ;
+                     rdfs:comment "\"Relates a robot to the previously confirmed space occupied before its current location.\"" ;
+                     rdfs:label "\"has previous location\"" .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/hasTarget
+:hasTarget rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/hasType
+:hasType rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/preferredSpace
+:preferredSpace rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+                rdfs:range ns3:Building ,
+                           ns3:Space ,
+                           ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/traversableCandidate
+:traversableCandidate rdf:type owl:ObjectProperty ;
+                      rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+                      rdfs:range ns3:Building ,
+                                 ns3:Space ,
+                                 ns3:Zone .
+
+
+###  https://brickschema.org/schema/Brick#isLocatedAt
+brick:isLocatedAt rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty ;
+                  rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+                  rdfs:range ns3:Building ,
+                             ns3:Space ,
+                             ns3:Zone .
+
+
+###  https://w3id.org/bot#containsZone
+ns3:containsZone rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://w3id.org/bot#hasSpace
+ns3:hasSpace rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf ns3:containsZone ;
+             rdfs:domain <http://elite.polito.it/ontologies/dogont.owl#room> ,
+                         ns3:Building ,
+                         ns3:Zone ;
+             rdfs:range <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> .
+
+
+###  https://w3id.org/bot#hasStorey
+ns3:hasStorey rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf ns3:containsZone .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/CoordinateX
+:CoordinateX rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :hasCoordinate ;
+             rdfs:domain ns3:Building ,
+                         ns3:Space ,
+                         ns3:Zone ;
+             rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/CoordinateY
+:CoordinateY rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :hasCoordinate ;
+             rdfs:domain ns3:Building ,
+                         ns3:Space ,
+                         ns3:Zone ;
+             rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/CoordinateZ
+:CoordinateZ rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf :hasCoordinate ;
+             rdfs:domain ns3:Building ,
+                         ns3:Space ,
+                         ns3:Zone ;
+             rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/distanceValue
+:distanceValue rdf:type owl:DatatypeProperty ;
+               rdfs:range xsd:decimal .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/hasCoordinate
+:hasCoordinate rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain ns3:Building ,
+                           ns3:Space ,
+                           ns3:Zone ;
+               rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/hasID
+:hasID rdf:type owl:DatatypeProperty ;
+       rdfs:domain ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+       rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/hasSize
+:hasSize rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf owl:topDataProperty ;
+         rdfs:domain ns3:Building ,
+                     ns3:Space ,
+                     ns3:Zone ;
+         rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/isTraversable
+:isTraversable rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:range xsd:boolean .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://elite.polito.it/ontologies/dogont.owl#room
+<http://elite.polito.it/ontologies/dogont.owl#room> rdf:type owl:Class ;
+                                                    rdfs:subClassOf ns3:Building ,
+                                                                    ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot
+<http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord
+:DistanceRecord rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/doorway
+:doorway rdf:type owl:Class ;
+         rdfs:subClassOf <http://elite.polito.it/ontologies/dogont.owl#room> ,
+                         ns3:Building ,
+                         ns3:Zone .
+
+
+###  https://w3id.org/bot#Building
+ns3:Building rdf:type owl:Class ;
+             rdfs:subClassOf ns3:Zone .
+
+
+###  https://w3id.org/bot#Site
+ns3:Site rdf:type owl:Class ;
+         rdfs:subClassOf ns3:Zone .
+
+
+###  https://w3id.org/bot#Space
+ns3:Space rdf:type owl:Class ;
+          rdfs:subClassOf ns3:Building ,
+                          ns3:Zone .
+
+
+###  https://w3id.org/bot#Storey
+ns3:Storey rdf:type owl:Class ;
+           rdfs:subClassOf ns3:Zone .
+
+
+###  https://w3id.org/bot#Zone
+ns3:Zone rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/Chouse
+:Chouse rdf:type owl:NamedIndividual ,
+                 ns3:Building ,
+                 ns3:Zone ;
+        ns3:containsZone :Level1 ,
+                         :Level2 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_01
+:DistanceRecord_space_16_space_01 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_01 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 3.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_04
+:DistanceRecord_space_16_space_04 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_04 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 6.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_05
+:DistanceRecord_space_16_space_05 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_05 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 5.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_06
+:DistanceRecord_space_16_space_06 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_06 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 4.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_07
+:DistanceRecord_space_16_space_07 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_07 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 3.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_08
+:DistanceRecord_space_16_space_08 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_08 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 2.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_09
+:DistanceRecord_space_16_space_09 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_09 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 1.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_10
+:DistanceRecord_space_16_space_10 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_10 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 2.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_12
+:DistanceRecord_space_16_space_12 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_12 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 6.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_13
+:DistanceRecord_space_16_space_13 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_13 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 7.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_15
+:DistanceRecord_space_16_space_15 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_15 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 1.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_16
+:DistanceRecord_space_16_space_16 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_16 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 0.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_17
+:DistanceRecord_space_16_space_17 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_17 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 1.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_18
+:DistanceRecord_space_16_space_18 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_18 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 2.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_20
+:DistanceRecord_space_16_space_20 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_20 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 6.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_21
+:DistanceRecord_space_16_space_21 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_21 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 5.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_22
+:DistanceRecord_space_16_space_22 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_22 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 4.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_23
+:DistanceRecord_space_16_space_23 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_23 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 3.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_24
+:DistanceRecord_space_16_space_24 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_24 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 2.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_25
+:DistanceRecord_space_16_space_25 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_25 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 3.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_29
+:DistanceRecord_space_16_space_29 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_29 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 7.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_30
+:DistanceRecord_space_16_space_30 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_30 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 6.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_31
+:DistanceRecord_space_16_space_31 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_31 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 5.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_32
+:DistanceRecord_space_16_space_32 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_32 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 4.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_33
+:DistanceRecord_space_16_space_33 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_33 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 5.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_34
+:DistanceRecord_space_16_space_34 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_34 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 6.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_35
+:DistanceRecord_space_16_space_35 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_35 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 7.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_36
+:DistanceRecord_space_16_space_36 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_36 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 8.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_37
+:DistanceRecord_space_16_space_37 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_37 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 9.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/DistanceRecord_space_16_space_40
+:DistanceRecord_space_16_space_40 rdf:type owl:NamedIndividual ,
+                                           :DistanceRecord ;
+                                  :distanceAtSpace :space_40 ;
+                                  :distanceForGoal :space_16 ;
+                                  :distanceValue 6.0000 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/Level1
+:Level1 rdf:type owl:NamedIndividual ,
+                 ns3:Storey ,
+                 ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/Level2
+:Level2 rdf:type owl:NamedIndividual ,
+                 ns3:Storey ,
+                 ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/Robot_1
+:Robot_1 rdf:type owl:NamedIndividual ,
+                  <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+         :hasPreviousLocation :space_01 ;
+         :hasTarget :space_16 ;
+         brick:isLocatedAt :space_08 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/Robot_Visual_01
+:Robot_Visual_01 rdf:type owl:NamedIndividual ,
+                          <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/Room_A
+:Room_A rdf:type owl:NamedIndividual ,
+                 <http://elite.polito.it/ontologies/dogont.owl#room> ,
+                 ns3:Building ,
+                 ns3:Zone ;
+        ns3:containsZone :Level2 ;
+        ns3:hasStorey :Level2 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/Room_B
+:Room_B rdf:type owl:NamedIndividual ,
+                 <http://elite.polito.it/ontologies/dogont.owl#room> ,
+                 ns3:Building ,
+                 ns3:Zone ;
+        ns3:containsZone :Level2 ;
+        ns3:hasStorey :Level2 .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/doorway_AB
+:doorway_AB rdf:type owl:NamedIndividual ,
+                     <http://elite.polito.it/ontologies/dogont.owl#room> ,
+                     :doorway ,
+                     ns3:Building ,
+                     ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/doorway_stair
+:doorway_stair rdf:type owl:NamedIndividual ,
+                        <http://elite.polito.it/ontologies/dogont.owl#room> ,
+                        :doorway ,
+                        ns3:Building ,
+                        ns3:Zone .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_01
+:space_01 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_02 ,
+                      :space_07 ,
+                      :space_08 ;
+          :diagonalAdjacentTo :space_07 ;
+          :edgeAdjacentTo :space_02 ,
+                          :space_08 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 1 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ;
+          :hasID "1" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_02
+:space_02 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_01 ,
+                      :space_03 ,
+                      :space_06 ,
+                      :space_07 ,
+                      :space_08 ;
+          :diagonalAdjacentTo :space_06 ,
+                              :space_08 ;
+          :edgeAdjacentTo :space_01 ,
+                          :space_03 ,
+                          :space_07 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 1 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ;
+          :hasID "2" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_03
+:space_03 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_02 ,
+                      :space_04 ,
+                      :space_05 ,
+                      :space_06 ,
+                      :space_07 ;
+          :diagonalAdjacentTo :space_05 ,
+                              :space_07 ;
+          :edgeAdjacentTo :space_02 ,
+                          :space_04 ,
+                          :space_06 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 1 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         3 ;
+          :hasID "3" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_04
+:space_04 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_03 ,
+                      :space_05 ,
+                      :space_06 ;
+          :diagonalAdjacentTo :space_06 ;
+          :edgeAdjacentTo :space_03 ,
+                          :space_05 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 1 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         4 ;
+          :hasID "4" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_05
+:space_05 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_03 ,
+                      :space_04 ,
+                      :space_06 ,
+                      :space_11 ,
+                      :space_12 ;
+          :diagonalAdjacentTo :space_03 ,
+                              :space_11 ;
+          :edgeAdjacentTo :space_04 ,
+                          :space_06 ,
+                          :space_12 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 2 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         4 ;
+          :hasID "5" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_06
+:space_06 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_02 ,
+                      :space_03 ,
+                      :space_04 ,
+                      :space_05 ,
+                      :space_07 ,
+                      :space_10 ,
+                      :space_11 ,
+                      :space_12 ;
+          :diagonalAdjacentTo :space_02 ,
+                              :space_04 ,
+                              :space_10 ,
+                              :space_12 ;
+          :edgeAdjacentTo :space_03 ,
+                          :space_05 ,
+                          :space_07 ,
+                          :space_11 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 2 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ;
+          :hasID "6" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_07
+:space_07 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_01 ,
+                      :space_02 ,
+                      :space_03 ,
+                      :space_06 ,
+                      :space_08 ,
+                      :space_09 ,
+                      :space_10 ,
+                      :space_11 ;
+          :diagonalAdjacentTo :space_01 ,
+                              :space_03 ,
+                              :space_09 ,
+                              :space_11 ;
+          :edgeAdjacentTo :space_02 ,
+                          :space_06 ,
+                          :space_08 ,
+                          :space_10 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 2 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ;
+          :hasID "7" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_08
+:space_08 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_01 ,
+                      :space_02 ,
+                      :space_07 ,
+                      :space_09 ,
+                      :space_10 ;
+          :diagonalAdjacentTo :space_02 ,
+                              :space_10 ;
+          :edgeAdjacentTo :space_01 ,
+                          :space_07 ,
+                          :space_09 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 2 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ;
+          :hasID "8" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_09
+:space_09 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_07 ,
+                      :space_08 ,
+                      :space_10 ,
+                      :space_15 ,
+                      :space_16 ;
+          :diagonalAdjacentTo :space_07 ,
+                              :space_15 ;
+          :edgeAdjacentTo :space_08 ,
+                          :space_10 ,
+                          :space_16 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 3 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         3 ;
+          :hasID "9" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_10
+:space_10 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_06 ,
+                      :space_07 ,
+                      :space_08 ,
+                      :space_09 ,
+                      :space_11 ,
+                      :space_14 ,
+                      :space_15 ,
+                      :space_16 ;
+          :diagonalAdjacentTo :space_06 ,
+                              :space_08 ,
+                              :space_14 ,
+                              :space_16 ;
+          :edgeAdjacentTo :space_07 ,
+                          :space_09 ,
+                          :space_11 ,
+                          :space_15 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 3 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ;
+          :hasID "10" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_11
+:space_11 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_05 ,
+                      :space_06 ,
+                      :space_07 ,
+                      :space_10 ,
+                      :space_12 ,
+                      :space_13 ,
+                      :space_14 ,
+                      :space_15 ;
+          :diagonalAdjacentTo :space_05 ,
+                              :space_07 ,
+                              :space_13 ,
+                              :space_15 ;
+          :edgeAdjacentTo :space_06 ,
+                          :space_10 ,
+                          :space_12 ,
+                          :space_14 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 3 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ;
+          :hasID "11" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_12
+:space_12 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_05 ,
+                      :space_06 ,
+                      :space_11 ,
+                      :space_13 ,
+                      :space_14 ;
+          :diagonalAdjacentTo :space_06 ,
+                              :space_14 ;
+          :edgeAdjacentTo :space_05 ,
+                          :space_11 ,
+                          :space_13 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 3 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ,
+                         4 ;
+          :hasID "12" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_13
+:space_13 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_11 ,
+                      :space_12 ,
+                      :space_14 ,
+                      :space_19 ,
+                      :space_20 ;
+          :diagonalAdjacentTo :space_11 ,
+                              :space_19 ;
+          :edgeAdjacentTo :space_12 ,
+                          :space_14 ,
+                          :space_20 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 4 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         4 ;
+          :hasID "13" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_14
+:space_14 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_10 ,
+                      :space_11 ,
+                      :space_12 ,
+                      :space_13 ,
+                      :space_15 ,
+                      :space_18 ,
+                      :space_19 ,
+                      :space_20 ,
+                      :space_21 ;
+          :diagonalAdjacentTo :space_10 ,
+                              :space_12 ,
+                              :space_18 ,
+                              :space_20 ,
+                              :space_21 ;
+          :edgeAdjacentTo :space_11 ,
+                          :space_13 ,
+                          :space_15 ,
+                          :space_19 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 4 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ,
+                         4 ;
+          :hasID "14" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_15
+:space_15 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_09 ,
+                      :space_10 ,
+                      :space_11 ,
+                      :space_14 ,
+                      :space_16 ,
+                      :space_17 ,
+                      :space_18 ,
+                      :space_19 ;
+          :diagonalAdjacentTo :space_09 ,
+                              :space_11 ,
+                              :space_17 ,
+                              :space_19 ;
+          :edgeAdjacentTo :space_10 ,
+                          :space_14 ,
+                          :space_16 ,
+                          :space_18 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 4 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         4 ;
+          :hasID "15" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_16
+:space_16 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_09 ,
+                      :space_10 ,
+                      :space_15 ,
+                      :space_17 ,
+                      :space_18 ;
+          :diagonalAdjacentTo :space_10 ,
+                              :space_18 ;
+          :edgeAdjacentTo :space_09 ,
+                          :space_15 ,
+                          :space_17 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 4 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         4 ;
+          :hasID "16" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_17
+:space_17 rdf:type owl:NamedIndividual ,
+                   <http://elite.polito.it/ontologies/dogont.owl#room> ,
+                   :doorway ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_15 ,
+                      :space_16 ,
+                      :space_18 ,
+                      :space_23 ,
+                      :space_24 ;
+          :diagonalAdjacentTo :space_15 ,
+                              :space_23 ;
+          :edgeAdjacentTo :space_16 ,
+                          :space_18 ,
+                          :space_24 ;
+          :hasType :doorway_stair ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 5 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         5 ;
+          :hasID "17" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_18
+:space_18 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_14 ,
+                      :space_15 ,
+                      :space_16 ,
+                      :space_17 ,
+                      :space_19 ,
+                      :space_22 ,
+                      :space_23 ,
+                      :space_24 ;
+          :diagonalAdjacentTo :space_14 ,
+                              :space_16 ,
+                              :space_22 ,
+                              :space_24 ;
+          :edgeAdjacentTo :space_15 ,
+                          :space_17 ,
+                          :space_19 ,
+                          :space_23 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 5 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         5 ;
+          :hasID "18" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_19
+:space_19 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_13 ,
+                      :space_14 ,
+                      :space_15 ,
+                      :space_18 ,
+                      :space_20 ,
+                      :space_21 ,
+                      :space_22 ,
+                      :space_23 ;
+          :diagonalAdjacentTo :space_13 ,
+                              :space_15 ,
+                              :space_21 ,
+                              :space_23 ;
+          :edgeAdjacentTo :space_14 ,
+                          :space_18 ,
+                          :space_20 ,
+                          :space_22 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 5 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ,
+                         5 ;
+          :hasID "19" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_20
+:space_20 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_13 ,
+                      :space_14 ,
+                      :space_19 ,
+                      :space_21 ,
+                      :space_22 ;
+          :diagonalAdjacentTo :space_14 ,
+                              :space_22 ;
+          :edgeAdjacentTo :space_13 ,
+                          :space_19 ,
+                          :space_21 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 5 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         4 ,
+                         5 ;
+          :hasID "20" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_21
+:space_21 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_14 ,
+                      :space_19 ,
+                      :space_20 ,
+                      :space_22 ,
+                      :space_27 ,
+                      :space_28 ;
+          :diagonalAdjacentTo :space_14 ,
+                              :space_19 ,
+                              :space_22 ,
+                              :space_27 ;
+          :edgeAdjacentTo :space_20 ,
+                          :space_22 ,
+                          :space_28 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 6 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         4 ,
+                         6 ;
+          :hasID "21" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_22
+:space_22 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_18 ,
+                      :space_19 ,
+                      :space_20 ,
+                      :space_21 ,
+                      :space_23 ,
+                      :space_26 ,
+                      :space_27 ,
+                      :space_28 ;
+          :diagonalAdjacentTo :space_18 ,
+                              :space_20 ,
+                              :space_21 ,
+                              :space_26 ,
+                              :space_28 ;
+          :edgeAdjacentTo :space_19 ,
+                          :space_21 ,
+                          :space_23 ,
+                          :space_27 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 6 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ,
+                         6 ;
+          :hasID "22" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_23
+:space_23 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_17 ,
+                      :space_18 ,
+                      :space_19 ,
+                      :space_22 ,
+                      :space_24 ,
+                      :space_25 ,
+                      :space_26 ,
+                      :space_27 ;
+          :diagonalAdjacentTo :space_17 ,
+                              :space_19 ,
+                              :space_25 ,
+                              :space_27 ;
+          :edgeAdjacentTo :space_18 ,
+                          :space_22 ,
+                          :space_24 ,
+                          :space_26 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 6 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         6 ;
+          :hasID "23" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_24
+:space_24 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_17 ,
+                      :space_18 ,
+                      :space_23 ,
+                      :space_25 ,
+                      :space_26 ;
+          :diagonalAdjacentTo :space_18 ,
+                              :space_26 ;
+          :edgeAdjacentTo :space_17 ,
+                          :space_23 ,
+                          :space_25 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 6 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         6 ;
+          :hasID "24" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_25
+:space_25 rdf:type owl:NamedIndividual ,
+                   <http://elite.polito.it/ontologies/dogont.owl#room> ,
+                   :doorway ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_23 ,
+                      :space_24 ,
+                      :space_26 ,
+                      :space_31 ,
+                      :space_32 ;
+          :diagonalAdjacentTo :space_23 ,
+                              :space_31 ;
+          :edgeAdjacentTo :space_24 ,
+                          :space_26 ,
+                          :space_32 ;
+          :hasType :doorway_AB ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 7 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         7 ;
+          :hasID "25" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_26
+:space_26 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_22 ,
+                      :space_23 ,
+                      :space_24 ,
+                      :space_25 ,
+                      :space_27 ,
+                      :space_30 ,
+                      :space_31 ,
+                      :space_32 ;
+          :diagonalAdjacentTo :space_22 ,
+                              :space_24 ,
+                              :space_30 ,
+                              :space_32 ;
+          :edgeAdjacentTo :space_23 ,
+                          :space_25 ,
+                          :space_27 ,
+                          :space_31 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 7 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         7 ;
+          :hasID "26" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_27
+:space_27 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_21 ,
+                      :space_22 ,
+                      :space_23 ,
+                      :space_26 ,
+                      :space_28 ,
+                      :space_29 ,
+                      :space_30 ,
+                      :space_31 ;
+          :diagonalAdjacentTo :space_21 ,
+                              :space_23 ,
+                              :space_29 ,
+                              :space_31 ;
+          :edgeAdjacentTo :space_22 ,
+                          :space_26 ,
+                          :space_28 ,
+                          :space_30 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 7 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ,
+                         7 ;
+          :hasID "27" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_28
+:space_28 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_21 ,
+                      :space_22 ,
+                      :space_27 ,
+                      :space_29 ,
+                      :space_30 ;
+          :diagonalAdjacentTo :space_22 ,
+                              :space_30 ;
+          :edgeAdjacentTo :space_21 ,
+                          :space_27 ,
+                          :space_29 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 7 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         4 ,
+                         7 ;
+          :hasID "28" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_29
+:space_29 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_27 ,
+                      :space_28 ,
+                      :space_30 ,
+                      :space_35 ,
+                      :space_36 ;
+          :diagonalAdjacentTo :space_27 ,
+                              :space_35 ;
+          :edgeAdjacentTo :space_28 ,
+                          :space_30 ,
+                          :space_36 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 8 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         4 ,
+                         8 ;
+          :hasID "29" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_30
+:space_30 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_26 ,
+                      :space_27 ,
+                      :space_28 ,
+                      :space_29 ,
+                      :space_31 ,
+                      :space_34 ,
+                      :space_35 ,
+                      :space_36 ;
+          :diagonalAdjacentTo :space_26 ,
+                              :space_28 ,
+                              :space_34 ,
+                              :space_36 ;
+          :edgeAdjacentTo :space_27 ,
+                          :space_29 ,
+                          :space_31 ,
+                          :space_35 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 8 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ,
+                         8 ;
+          :hasID "30" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_31
+:space_31 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_25 ,
+                      :space_26 ,
+                      :space_27 ,
+                      :space_30 ,
+                      :space_32 ,
+                      :space_33 ,
+                      :space_34 ,
+                      :space_35 ;
+          :diagonalAdjacentTo :space_25 ,
+                              :space_27 ,
+                              :space_33 ,
+                              :space_35 ;
+          :edgeAdjacentTo :space_26 ,
+                          :space_30 ,
+                          :space_32 ,
+                          :space_34 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 8 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         8 ;
+          :hasID "31" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_32
+:space_32 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_25 ,
+                      :space_26 ,
+                      :space_31 ,
+                      :space_33 ,
+                      :space_34 ;
+          :diagonalAdjacentTo :space_26 ,
+                              :space_34 ;
+          :edgeAdjacentTo :space_25 ,
+                          :space_31 ,
+                          :space_33 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 8 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         8 ,
+                         "[1,8,2]" ;
+          :hasID "32" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_33
+:space_33 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_31 ,
+                      :space_32 ,
+                      :space_34 ,
+                      :space_39 ,
+                      :space_40 ;
+          :diagonalAdjacentTo :space_31 ,
+                              :space_39 ;
+          :edgeAdjacentTo :space_32 ,
+                          :space_34 ,
+                          :space_40 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 9 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         2 ,
+                         9 ,
+                         "[1,9,2]" ;
+          :hasID "33" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_34
+:space_34 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_30 ,
+                      :space_31 ,
+                      :space_32 ,
+                      :space_33 ,
+                      :space_35 ,
+                      :space_38 ,
+                      :space_39 ,
+                      :space_40 ;
+          :diagonalAdjacentTo :space_30 ,
+                              :space_32 ,
+                              :space_38 ,
+                              :space_40 ;
+          :edgeAdjacentTo :space_31 ,
+                          :space_33 ,
+                          :space_35 ,
+                          :space_39 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 9 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         9 ;
+          :hasID "34" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_35
+:space_35 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_29 ,
+                      :space_30 ,
+                      :space_31 ,
+                      :space_34 ,
+                      :space_36 ,
+                      :space_37 ,
+                      :space_38 ,
+                      :space_39 ;
+          :diagonalAdjacentTo :space_29 ,
+                              :space_31 ,
+                              :space_37 ,
+                              :space_39 ;
+          :edgeAdjacentTo :space_30 ,
+                          :space_34 ,
+                          :space_36 ,
+                          :space_38 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 9 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         3 ,
+                         9 ;
+          :hasID "35" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_36
+:space_36 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_29 ,
+                      :space_30 ,
+                      :space_35 ,
+                      :space_37 ,
+                      :space_38 ;
+          :diagonalAdjacentTo :space_30 ,
+                              :space_38 ;
+          :edgeAdjacentTo :space_29 ,
+                          :space_35 ,
+                          :space_37 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 9 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 2 ,
+                         4 ,
+                         9 ;
+          :hasID "36" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_37
+:space_37 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_35 ,
+                      :space_36 ,
+                      :space_38 ;
+          :diagonalAdjacentTo :space_35 ;
+          :edgeAdjacentTo :space_36 ,
+                          :space_38 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 4 ;
+          :CoordinateY 10 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 10 ,
+                         2 ,
+                         4 ;
+          :hasID "37" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_38
+:space_38 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_34 ,
+                      :space_35 ,
+                      :space_36 ,
+                      :space_37 ,
+                      :space_39 ;
+          :diagonalAdjacentTo :space_34 ,
+                              :space_36 ;
+          :edgeAdjacentTo :space_35 ,
+                          :space_37 ,
+                          :space_39 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 3 ;
+          :CoordinateY 10 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 10 ,
+                         2 ,
+                         3 ;
+          :hasID "38" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_39
+:space_39 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_33 ,
+                      :space_34 ,
+                      :space_35 ,
+                      :space_38 ,
+                      :space_40 ;
+          :diagonalAdjacentTo :space_33 ,
+                              :space_35 ;
+          :edgeAdjacentTo :space_34 ,
+                          :space_38 ,
+                          :space_40 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 2 ;
+          :CoordinateY 10 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 10 ,
+                         2 ;
+          :hasID "39" ;
+          :hasSize "1*1" ;
+          :isTraversable "false"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/xinichai/ontologies/2026/Bso/space_40
+:space_40 rdf:type owl:NamedIndividual ,
+                   ns3:Building ,
+                   ns3:Space ,
+                   ns3:Zone ;
+          :adjacentTo :space_33 ,
+                      :space_34 ,
+                      :space_39 ;
+          :diagonalAdjacentTo :space_34 ;
+          :edgeAdjacentTo :space_33 ,
+                          :space_39 ;
+          ns3:containsZone :Level2 ;
+          ns3:hasStorey :Level2 ;
+          :CoordinateX 1 ;
+          :CoordinateY 10 ;
+          :CoordinateZ 2 ;
+          :hasCoordinate 1 ,
+                         10 ,
+                         2 ;
+          :hasID "40" ;
+          :hasSize "1*1" ;
+          :isTraversable "true"^^xsd:boolean .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+:r rdf:type ns1:Variable .
+
+:s rdf:type ns1:Variable .
+
+:n rdf:type ns1:Variable .
+
+:g rdf:type ns1:Variable .
+
+:ds rdf:type ns1:Variable .
+
+:d1 rdf:type ns1:Variable .
+
+:dn rdf:type ns1:Variable .
+
+:d2 rdf:type ns1:Variable .
+
+[ ns2:isRuleEnabled "true"^^xsd:boolean ;
+   rdfs:comment "Candidate space generation" ;
+   rdfs:label "Rule A" ;
+   rdf:type ns1:Imp ;
+   ns1:body [ rdf:type ns1:AtomList ;
+              rdf:first [ rdf:type ns1:ClassAtom ;
+                          ns1:classPredicate <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+                          ns1:argument1 :r
+                        ] ;
+              rdf:rest [ rdf:type ns1:AtomList ;
+                         rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                                     ns1:propertyPredicate brick:isLocatedAt ;
+                                     ns1:argument1 :r ;
+                                     ns1:argument2 :s
+                                   ] ;
+                         rdf:rest [ rdf:type ns1:AtomList ;
+                                    rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                                                ns1:propertyPredicate :edgeAdjacentTo ;
+                                                ns1:argument1 :s ;
+                                                ns1:argument2 :n
+                                              ] ;
+                                    rdf:rest rdf:nil
+                                  ]
+                       ]
+            ] ;
+   ns1:head [ rdf:type ns1:AtomList ;
+              rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                          ns1:propertyPredicate :candidateSpace ;
+                          ns1:argument1 :r ;
+                          ns1:argument2 :n
+                        ] ;
+              rdf:rest rdf:nil
+            ]
+ ] .
+
+[ ns2:isRuleEnabled "true"^^xsd:boolean ;
+   rdfs:comment "Target space filtering" ;
+   rdfs:label "Rule C" ;
+   rdf:type ns1:Imp ;
+   ns1:body [ rdf:type ns1:AtomList ;
+              rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                          ns1:propertyPredicate :traversableCandidate ;
+                          ns1:argument1 :r ;
+                          ns1:argument2 :n
+                        ] ;
+              rdf:rest [ rdf:type ns1:AtomList ;
+                         rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                                     ns1:propertyPredicate brick:isLocatedAt ;
+                                     ns1:argument1 :r ;
+                                     ns1:argument2 :s
+                                   ] ;
+                         rdf:rest [ rdf:type ns1:AtomList ;
+                                    rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                                                ns1:propertyPredicate :hasTarget ;
+                                                ns1:argument1 :r ;
+                                                ns1:argument2 :g
+                                              ] ;
+                                    rdf:rest [ rdf:type ns1:AtomList ;
+                                               rdf:first [ rdf:type ns1:ClassAtom ;
+                                                           ns1:classPredicate :DistanceRecord ;
+                                                           ns1:argument1 :ds
+                                                         ] ;
+                                               rdf:rest [ rdf:type ns1:AtomList ;
+                                                          rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                                                                      ns1:propertyPredicate :distanceForGoal ;
+                                                                      ns1:argument1 :ds ;
+                                                                      ns1:argument2 :g
+                                                                    ] ;
+                                                          rdf:rest [ rdf:type ns1:AtomList ;
+                                                                     rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                                                                                 ns1:propertyPredicate :distanceAtSpace ;
+                                                                                 ns1:argument1 :ds ;
+                                                                                 ns1:argument2 :s
+                                                                               ] ;
+                                                                     rdf:rest [ rdf:type ns1:AtomList ;
+                                                                                rdf:first [ rdf:type ns1:DatavaluedPropertyAtom ;
+                                                                                            ns1:propertyPredicate :distanceValue ;
+                                                                                            ns1:argument1 :ds ;
+                                                                                            ns1:argument2 :d1
+                                                                                          ] ;
+                                                                                rdf:rest [ rdf:type ns1:AtomList ;
+                                                                                           rdf:first [ rdf:type ns1:ClassAtom ;
+                                                                                                       ns1:classPredicate :DistanceRecord ;
+                                                                                                       ns1:argument1 :dn
+                                                                                                     ] ;
+                                                                                           rdf:rest [ rdf:type ns1:AtomList ;
+                                                                                                      rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                                                                                                                  ns1:propertyPredicate :distanceForGoal ;
+                                                                                                                  ns1:argument1 :dn ;
+                                                                                                                  ns1:argument2 :g
+                                                                                                                ] ;
+                                                                                                      rdf:rest [ rdf:type ns1:AtomList ;
+                                                                                                                 rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                                                                                                                             ns1:propertyPredicate :distanceAtSpace ;
+                                                                                                                             ns1:argument1 :dn ;
+                                                                                                                             ns1:argument2 :n
+                                                                                                                           ] ;
+                                                                                                                 rdf:rest [ rdf:type ns1:AtomList ;
+                                                                                                                            rdf:first [ rdf:type ns1:DatavaluedPropertyAtom ;
+                                                                                                                                        ns1:propertyPredicate :distanceValue ;
+                                                                                                                                        ns1:argument1 :dn ;
+                                                                                                                                        ns1:argument2 :d2
+                                                                                                                                      ] ;
+                                                                                                                            rdf:rest [ rdf:type ns1:AtomList ;
+                                                                                                                                       rdf:first [ rdf:type ns1:BuiltinAtom ;
+                                                                                                                                                   ns1:builtin <http://www.w3.org/2003/11/swrlb#lessThan> ;
+                                                                                                                                                   ns1:arguments ( :d2
+                                                                                                                                                                   :d1
+                                                                                                                                                                 )
+                                                                                                                                                 ] ;
+                                                                                                                                       rdf:rest rdf:nil
+                                                                                                                                     ]
+                                                                                                                          ]
+                                                                                                               ]
+                                                                                                    ]
+                                                                                         ]
+                                                                              ]
+                                                                   ]
+                                                        ]
+                                             ]
+                                  ]
+                       ]
+            ] ;
+   ns1:head [ rdf:type ns1:AtomList ;
+              rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                          ns1:propertyPredicate :goalDirectedCandidate ;
+                          ns1:argument1 :r ;
+                          ns1:argument2 :n
+                        ] ;
+              rdf:rest rdf:nil
+            ]
+ ] .
+
+[ ns2:isRuleEnabled "true"^^xsd:boolean ;
+   rdfs:comment "traversable space filtering" ;
+   rdfs:label "Rule B" ;
+   rdf:type ns1:Imp ;
+   ns1:body [ rdf:type ns1:AtomList ;
+              rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                          ns1:propertyPredicate :candidateSpace ;
+                          ns1:argument1 :r ;
+                          ns1:argument2 :n
+                        ] ;
+              rdf:rest [ rdf:type ns1:AtomList ;
+                         rdf:first [ rdf:type ns1:DatavaluedPropertyAtom ;
+                                     ns1:propertyPredicate :isTraversable ;
+                                     ns1:argument1 :n ;
+                                     ns1:argument2 "true"^^xsd:boolean
+                                   ] ;
+                         rdf:rest rdf:nil
+                       ]
+            ] ;
+   ns1:head [ rdf:type ns1:AtomList ;
+              rdf:first [ rdf:type ns1:IndividualPropertyAtom ;
+                          ns1:propertyPredicate :traversableCandidate ;
+                          ns1:argument1 :r ;
+                          ns1:argument2 :n
+                        ] ;
+              rdf:rest rdf:nil
+            ]
+ ] .
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

@@ -1,0 +1,1 @@
+{"Collections":[{"sheetName":"Sheet1","startColumn":"A","endColumn":"B","startRow":"47","endRow":"101","comment":"","rule":"Individual: @A*\nFacts: adjacentTo @B*","active":true},{"sheetName":"Sheet1","startColumn":"I","endColumn":"J","startRow":"47","endRow":"101","comment":"","rule":"Individual: @I*\nFacts: adjacentTo @J*","active":true}]}

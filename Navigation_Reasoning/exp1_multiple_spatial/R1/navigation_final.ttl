@@ -1,0 +1,1662 @@
+@prefix : <http://www.semanticweb.org/xinichai/ontologies/2026/Bso/> .
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix ns1: <http://www.w3.org/2003/11/swrl#> .
+@prefix ns2: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#> .
+@prefix ns3: <https://w3id.org/bot#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns2:isRuleEnabled a owl:AnnotationProperty .
+
+<http://www.semanticweb.org/xinichai/ontologies/2026/Bso> a owl:Ontology .
+
+:Chouse a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Zone ;
+    ns3:containsZone :Level1,
+        :Level2 .
+
+:CoordinateX a owl:DatatypeProperty ;
+    rdfs:domain ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf :hasCoordinate .
+
+:CoordinateY a owl:DatatypeProperty ;
+    rdfs:domain ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf :hasCoordinate .
+
+:CoordinateZ a owl:DatatypeProperty ;
+    rdfs:domain ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf :hasCoordinate .
+
+:DistanceRecord_space_16_space_01 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_01 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 3.0000 .
+
+:DistanceRecord_space_16_space_04 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_04 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 6.0000 .
+
+:DistanceRecord_space_16_space_05 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_05 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 5.0000 .
+
+:DistanceRecord_space_16_space_06 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_06 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 4.0000 .
+
+:DistanceRecord_space_16_space_07 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_07 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 3.0000 .
+
+:DistanceRecord_space_16_space_08 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_08 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 2.0000 .
+
+:DistanceRecord_space_16_space_09 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_09 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 1.0000 .
+
+:DistanceRecord_space_16_space_10 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_10 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 2.0000 .
+
+:DistanceRecord_space_16_space_12 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_12 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 6.0000 .
+
+:DistanceRecord_space_16_space_13 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_13 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 7.0000 .
+
+:DistanceRecord_space_16_space_15 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_15 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 1.0000 .
+
+:DistanceRecord_space_16_space_16 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_16 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 0.0000 .
+
+:DistanceRecord_space_16_space_17 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_17 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 1.0000 .
+
+:DistanceRecord_space_16_space_18 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_18 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 2.0000 .
+
+:DistanceRecord_space_16_space_20 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_20 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 6.0000 .
+
+:DistanceRecord_space_16_space_21 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_21 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 5.0000 .
+
+:DistanceRecord_space_16_space_22 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_22 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 4.0000 .
+
+:DistanceRecord_space_16_space_23 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_23 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 3.0000 .
+
+:DistanceRecord_space_16_space_24 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_24 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 2.0000 .
+
+:DistanceRecord_space_16_space_25 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_25 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 3.0000 .
+
+:DistanceRecord_space_16_space_29 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_29 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 7.0000 .
+
+:DistanceRecord_space_16_space_30 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_30 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 6.0000 .
+
+:DistanceRecord_space_16_space_31 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_31 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 5.0000 .
+
+:DistanceRecord_space_16_space_32 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_32 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 4.0000 .
+
+:DistanceRecord_space_16_space_33 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_33 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 5.0000 .
+
+:DistanceRecord_space_16_space_34 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_34 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 6.0000 .
+
+:DistanceRecord_space_16_space_35 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_35 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 7.0000 .
+
+:DistanceRecord_space_16_space_36 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_36 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 8.0000 .
+
+:DistanceRecord_space_16_space_37 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_37 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 9.0000 .
+
+:DistanceRecord_space_16_space_40 a :DistanceRecord,
+        owl:NamedIndividual ;
+    :distanceAtSpace :space_40 ;
+    :distanceForGoal :space_16 ;
+    :distanceValue 6.0000 .
+
+:Robot_1 a <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot>,
+        owl:NamedIndividual ;
+    :candidateSpace :space_02,
+        :space_08 ;
+    :goalDirectedCandidate :space_08 ;
+    :hasNextStep :space_08 ;
+    :hasTarget :space_16 ;
+    :traversableCandidate :space_08 ;
+    brick:isLocatedAt :space_01 .
+
+:Robot_Visual_01 a <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot>,
+        owl:NamedIndividual .
+
+:Room_A a <http://elite.polito.it/ontologies/dogont.owl#room>,
+        owl:NamedIndividual,
+        ns3:Building,
+        ns3:Zone ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:Room_B a <http://elite.polito.it/ontologies/dogont.owl#room>,
+        owl:NamedIndividual,
+        ns3:Building,
+        ns3:Zone ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:diagonalAdjacentTo a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:subPropertyOf :adjacentTo .
+
+:goalDirectedCondition a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:range ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:hasID a owl:DatatypeProperty ;
+    rdfs:domain ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:range xsd:integer .
+
+:hasNextStep a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:range ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:hasPreviousLocation a owl:ObjectProperty ;
+    rdfs:label "\"has previous location\"" ;
+    rdfs:comment "\"Relates a robot to the previously confirmed space occupied before its current location.\"" ;
+    rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:range ns3:Building,
+        ns3:Space,
+        ns3:Zone .
+
+:hasSize a owl:DatatypeProperty ;
+    rdfs:domain ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+:hasType a owl:ObjectProperty ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:preferredSpace a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:range ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+ns3:Site a owl:Class ;
+    rdfs:subClassOf ns3:Zone .
+
+ns3:hasSpace a owl:ObjectProperty ;
+    rdfs:domain <http://elite.polito.it/ontologies/dogont.owl#room>,
+        ns3:Building,
+        ns3:Zone ;
+    rdfs:range <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:subPropertyOf ns3:containsZone .
+
+ns3:hasStorey a owl:ObjectProperty ;
+    rdfs:subPropertyOf ns3:containsZone .
+
+:Level1 a owl:NamedIndividual,
+        ns3:Storey,
+        ns3:Zone .
+
+:doorway_AB a <http://elite.polito.it/ontologies/dogont.owl#room>,
+        :doorway,
+        owl:NamedIndividual,
+        ns3:Building,
+        ns3:Zone .
+
+:doorway_stair a <http://elite.polito.it/ontologies/dogont.owl#room>,
+        :doorway,
+        owl:NamedIndividual,
+        ns3:Building,
+        ns3:Zone .
+
+:edgeAdjacentTo a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:subPropertyOf :adjacentTo .
+
+:goalDirectedCandidate a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:range ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:hasTarget a owl:ObjectProperty ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:isTraversable a owl:DatatypeProperty ;
+    rdfs:range xsd:boolean ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+:adjacentTo a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:candidateSpace a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:d1 a ns1:Variable .
+
+:d2 a ns1:Variable .
+
+:distanceAtSpace a owl:ObjectProperty ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:distanceForGoal a owl:ObjectProperty .
+
+:distanceValue a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal .
+
+:traversableCandidate a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:range ns3:Building,
+        ns3:Space,
+        ns3:Zone .
+
+brick:isLocatedAt a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ;
+    rdfs:range ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+ns3:Storey a owl:Class ;
+    rdfs:subClassOf ns3:Zone .
+
+ns3:containsZone a owl:ObjectProperty ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+:g a ns1:Variable .
+
+:hasCoordinate a owl:DatatypeProperty ;
+    rdfs:domain ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+:dn a ns1:Variable .
+
+:doorway a owl:Class ;
+    rdfs:subClassOf <http://elite.polito.it/ontologies/dogont.owl#room>,
+        ns3:Building,
+        ns3:Zone .
+
+:ds a ns1:Variable .
+
+:s a ns1:Variable .
+
+:space_04 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 1 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_03,
+        :space_05,
+        :space_06 ;
+    :diagonalAdjacentTo :space_06 ;
+    :edgeAdjacentTo :space_03,
+        :space_05 ;
+    :hasCoordinate 1,
+        2,
+        4 ;
+    :hasID "4" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_37 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 10 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_35,
+        :space_36,
+        :space_38 ;
+    :diagonalAdjacentTo :space_35 ;
+    :edgeAdjacentTo :space_36,
+        :space_38 ;
+    :hasCoordinate 2,
+        4,
+        10 ;
+    :hasID "37" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_40 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 10 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_33,
+        :space_34,
+        :space_39 ;
+    :diagonalAdjacentTo :space_34 ;
+    :edgeAdjacentTo :space_33,
+        :space_39 ;
+    :hasCoordinate 1,
+        2,
+        10 ;
+    :hasID "40" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+<http://elite.polito.it/ontologies/dogont.owl#room> a owl:Class ;
+    rdfs:subClassOf ns3:Building,
+        ns3:Zone .
+
+:n a ns1:Variable .
+
+:space_01 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 1 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_02,
+        :space_07,
+        :space_08 ;
+    :diagonalAdjacentTo :space_07 ;
+    :edgeAdjacentTo :space_02,
+        :space_08 ;
+    :hasCoordinate 1,
+        2 ;
+    :hasID "1" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:r a ns1:Variable .
+
+:space_03 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 1 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_02,
+        :space_04,
+        :space_05,
+        :space_06,
+        :space_07 ;
+    :diagonalAdjacentTo :space_05,
+        :space_07 ;
+    :edgeAdjacentTo :space_02,
+        :space_04,
+        :space_06 ;
+    :hasCoordinate 1,
+        2,
+        3 ;
+    :hasID "3" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_28 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 7 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_21,
+        :space_22,
+        :space_27,
+        :space_29,
+        :space_30 ;
+    :diagonalAdjacentTo :space_22,
+        :space_30 ;
+    :edgeAdjacentTo :space_21,
+        :space_27,
+        :space_29 ;
+    :hasCoordinate 2,
+        4,
+        7 ;
+    :hasID "28" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_38 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 10 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_34,
+        :space_35,
+        :space_36,
+        :space_37,
+        :space_39 ;
+    :diagonalAdjacentTo :space_34,
+        :space_36 ;
+    :edgeAdjacentTo :space_35,
+        :space_37,
+        :space_39 ;
+    :hasCoordinate 2,
+        3,
+        10 ;
+    :hasID "38" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_39 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 10 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_33,
+        :space_34,
+        :space_35,
+        :space_38,
+        :space_40 ;
+    :diagonalAdjacentTo :space_33,
+        :space_35 ;
+    :edgeAdjacentTo :space_34,
+        :space_38,
+        :space_40 ;
+    :hasCoordinate 2,
+        10 ;
+    :hasID "39" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_02 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 1 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_01,
+        :space_03,
+        :space_06,
+        :space_07,
+        :space_08 ;
+    :diagonalAdjacentTo :space_06,
+        :space_08 ;
+    :edgeAdjacentTo :space_01,
+        :space_03,
+        :space_07 ;
+    :hasCoordinate 1,
+        2 ;
+    :hasID "2" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_05 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 2 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_03,
+        :space_04,
+        :space_06,
+        :space_11,
+        :space_12 ;
+    :diagonalAdjacentTo :space_03,
+        :space_11 ;
+    :edgeAdjacentTo :space_04,
+        :space_06,
+        :space_12 ;
+    :hasCoordinate 2,
+        4 ;
+    :hasID "5" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_09 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 3 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_07,
+        :space_08,
+        :space_10,
+        :space_15,
+        :space_16 ;
+    :diagonalAdjacentTo :space_07,
+        :space_15 ;
+    :edgeAdjacentTo :space_08,
+        :space_10,
+        :space_16 ;
+    :hasCoordinate 1,
+        2,
+        3 ;
+    :hasID "9" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_12 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 3 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_05,
+        :space_06,
+        :space_11,
+        :space_13,
+        :space_14 ;
+    :diagonalAdjacentTo :space_06,
+        :space_14 ;
+    :edgeAdjacentTo :space_05,
+        :space_11,
+        :space_13 ;
+    :hasCoordinate 2,
+        3,
+        4 ;
+    :hasID "12" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_13 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 4 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_11,
+        :space_12,
+        :space_14,
+        :space_19,
+        :space_20 ;
+    :diagonalAdjacentTo :space_11,
+        :space_19 ;
+    :edgeAdjacentTo :space_12,
+        :space_14,
+        :space_20 ;
+    :hasCoordinate 2,
+        4 ;
+    :hasID "13" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_17 a <http://elite.polito.it/ontologies/dogont.owl#room>,
+        :doorway,
+        owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 5 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_15,
+        :space_16,
+        :space_18,
+        :space_23,
+        :space_24 ;
+    :diagonalAdjacentTo :space_15,
+        :space_23 ;
+    :edgeAdjacentTo :space_16,
+        :space_18,
+        :space_24 ;
+    :hasCoordinate 1,
+        2,
+        5 ;
+    :hasID "17" ;
+    :hasSize "1*1" ;
+    :hasType :doorway_stair ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_20 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 5 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_13,
+        :space_14,
+        :space_19,
+        :space_21,
+        :space_22 ;
+    :diagonalAdjacentTo :space_14,
+        :space_22 ;
+    :edgeAdjacentTo :space_13,
+        :space_19,
+        :space_21 ;
+    :hasCoordinate 2,
+        4,
+        5 ;
+    :hasID "20" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_24 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 6 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_17,
+        :space_18,
+        :space_23,
+        :space_25,
+        :space_26 ;
+    :diagonalAdjacentTo :space_18,
+        :space_26 ;
+    :edgeAdjacentTo :space_17,
+        :space_23,
+        :space_25 ;
+    :hasCoordinate 1,
+        2,
+        6 ;
+    :hasID "24" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_25 a <http://elite.polito.it/ontologies/dogont.owl#room>,
+        :doorway,
+        owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 7 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_23,
+        :space_24,
+        :space_26,
+        :space_31,
+        :space_32 ;
+    :diagonalAdjacentTo :space_23,
+        :space_31 ;
+    :edgeAdjacentTo :space_24,
+        :space_26,
+        :space_32 ;
+    :hasCoordinate 1,
+        2,
+        7 ;
+    :hasID "25" ;
+    :hasSize "1*1" ;
+    :hasType :doorway_AB ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_29 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 8 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_27,
+        :space_28,
+        :space_30,
+        :space_35,
+        :space_36 ;
+    :diagonalAdjacentTo :space_27,
+        :space_35 ;
+    :edgeAdjacentTo :space_28,
+        :space_30,
+        :space_36 ;
+    :hasCoordinate 2,
+        4,
+        8 ;
+    :hasID "29" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_32 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 8 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_25,
+        :space_26,
+        :space_31,
+        :space_33,
+        :space_34 ;
+    :diagonalAdjacentTo :space_26,
+        :space_34 ;
+    :edgeAdjacentTo :space_25,
+        :space_31,
+        :space_33 ;
+    :hasCoordinate 1,
+        2,
+        8,
+        "[1,8,2]" ;
+    :hasID "32" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_33 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 9 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_31,
+        :space_32,
+        :space_34,
+        :space_39,
+        :space_40 ;
+    :diagonalAdjacentTo :space_31,
+        :space_39 ;
+    :edgeAdjacentTo :space_32,
+        :space_34,
+        :space_40 ;
+    :hasCoordinate 1,
+        2,
+        9,
+        "[1,9,2]" ;
+    :hasID "33" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_36 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 9 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_29,
+        :space_30,
+        :space_35,
+        :space_37,
+        :space_38 ;
+    :diagonalAdjacentTo :space_30,
+        :space_38 ;
+    :edgeAdjacentTo :space_29,
+        :space_35,
+        :space_37 ;
+    :hasCoordinate 2,
+        4,
+        9 ;
+    :hasID "36" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+<http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> a owl:Class .
+
+:space_21 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 4 ;
+    :CoordinateY 6 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_14,
+        :space_19,
+        :space_20,
+        :space_22,
+        :space_27,
+        :space_28 ;
+    :diagonalAdjacentTo :space_14,
+        :space_19,
+        :space_22,
+        :space_27 ;
+    :edgeAdjacentTo :space_20,
+        :space_22,
+        :space_28 ;
+    :hasCoordinate 2,
+        4,
+        6 ;
+    :hasID "21" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_08 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 2 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_01,
+        :space_02,
+        :space_07,
+        :space_09,
+        :space_10 ;
+    :diagonalAdjacentTo :space_02,
+        :space_10 ;
+    :edgeAdjacentTo :space_01,
+        :space_07,
+        :space_09 ;
+    :hasCoordinate 1,
+        2 ;
+    :hasID "8" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_11 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 3 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_05,
+        :space_06,
+        :space_07,
+        :space_10,
+        :space_12,
+        :space_13,
+        :space_14,
+        :space_15 ;
+    :diagonalAdjacentTo :space_05,
+        :space_07,
+        :space_13,
+        :space_15 ;
+    :edgeAdjacentTo :space_06,
+        :space_10,
+        :space_12,
+        :space_14 ;
+    :hasCoordinate 2,
+        3 ;
+    :hasID "11" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_19 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 5 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_13,
+        :space_14,
+        :space_15,
+        :space_18,
+        :space_20,
+        :space_21,
+        :space_22,
+        :space_23 ;
+    :diagonalAdjacentTo :space_13,
+        :space_15,
+        :space_21,
+        :space_23 ;
+    :edgeAdjacentTo :space_14,
+        :space_18,
+        :space_20,
+        :space_22 ;
+    :hasCoordinate 2,
+        3,
+        5 ;
+    :hasID "19" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_26 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 7 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_22,
+        :space_23,
+        :space_24,
+        :space_25,
+        :space_27,
+        :space_30,
+        :space_31,
+        :space_32 ;
+    :diagonalAdjacentTo :space_22,
+        :space_24,
+        :space_30,
+        :space_32 ;
+    :edgeAdjacentTo :space_23,
+        :space_25,
+        :space_27,
+        :space_31 ;
+    :hasCoordinate 2,
+        7 ;
+    :hasID "26" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_27 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 7 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_21,
+        :space_22,
+        :space_23,
+        :space_26,
+        :space_28,
+        :space_29,
+        :space_30,
+        :space_31 ;
+    :diagonalAdjacentTo :space_21,
+        :space_23,
+        :space_29,
+        :space_31 ;
+    :edgeAdjacentTo :space_22,
+        :space_26,
+        :space_28,
+        :space_30 ;
+    :hasCoordinate 2,
+        3,
+        7 ;
+    :hasID "27" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_06 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 2 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_02,
+        :space_03,
+        :space_04,
+        :space_05,
+        :space_07,
+        :space_10,
+        :space_11,
+        :space_12 ;
+    :diagonalAdjacentTo :space_02,
+        :space_04,
+        :space_10,
+        :space_12 ;
+    :edgeAdjacentTo :space_03,
+        :space_05,
+        :space_07,
+        :space_11 ;
+    :hasCoordinate 2,
+        3 ;
+    :hasID "6" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_07 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 2 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_01,
+        :space_02,
+        :space_03,
+        :space_06,
+        :space_08,
+        :space_09,
+        :space_10,
+        :space_11 ;
+    :diagonalAdjacentTo :space_01,
+        :space_03,
+        :space_09,
+        :space_11 ;
+    :edgeAdjacentTo :space_02,
+        :space_06,
+        :space_08,
+        :space_10 ;
+    :hasCoordinate 2 ;
+    :hasID "7" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_10 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 3 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_06,
+        :space_07,
+        :space_08,
+        :space_09,
+        :space_11,
+        :space_14,
+        :space_15,
+        :space_16 ;
+    :diagonalAdjacentTo :space_06,
+        :space_08,
+        :space_14,
+        :space_16 ;
+    :edgeAdjacentTo :space_07,
+        :space_09,
+        :space_11,
+        :space_15 ;
+    :hasCoordinate 2,
+        3 ;
+    :hasID "10" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_15 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 4 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_09,
+        :space_10,
+        :space_11,
+        :space_14,
+        :space_16,
+        :space_17,
+        :space_18,
+        :space_19 ;
+    :diagonalAdjacentTo :space_09,
+        :space_11,
+        :space_17,
+        :space_19 ;
+    :edgeAdjacentTo :space_10,
+        :space_14,
+        :space_16,
+        :space_18 ;
+    :hasCoordinate 2,
+        4 ;
+    :hasID "15" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_18 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 5 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_14,
+        :space_15,
+        :space_16,
+        :space_17,
+        :space_19,
+        :space_22,
+        :space_23,
+        :space_24 ;
+    :diagonalAdjacentTo :space_14,
+        :space_16,
+        :space_22,
+        :space_24 ;
+    :edgeAdjacentTo :space_15,
+        :space_17,
+        :space_19,
+        :space_23 ;
+    :hasCoordinate 2,
+        5 ;
+    :hasID "18" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_23 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 6 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_17,
+        :space_18,
+        :space_19,
+        :space_22,
+        :space_24,
+        :space_25,
+        :space_26,
+        :space_27 ;
+    :diagonalAdjacentTo :space_17,
+        :space_19,
+        :space_25,
+        :space_27 ;
+    :edgeAdjacentTo :space_18,
+        :space_22,
+        :space_24,
+        :space_26 ;
+    :hasCoordinate 2,
+        6 ;
+    :hasID "23" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_30 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 8 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_26,
+        :space_27,
+        :space_28,
+        :space_29,
+        :space_31,
+        :space_34,
+        :space_35,
+        :space_36 ;
+    :diagonalAdjacentTo :space_26,
+        :space_28,
+        :space_34,
+        :space_36 ;
+    :edgeAdjacentTo :space_27,
+        :space_29,
+        :space_31,
+        :space_35 ;
+    :hasCoordinate 2,
+        3,
+        8 ;
+    :hasID "30" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_31 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 8 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_25,
+        :space_26,
+        :space_27,
+        :space_30,
+        :space_32,
+        :space_33,
+        :space_34,
+        :space_35 ;
+    :diagonalAdjacentTo :space_25,
+        :space_27,
+        :space_33,
+        :space_35 ;
+    :edgeAdjacentTo :space_26,
+        :space_30,
+        :space_32,
+        :space_34 ;
+    :hasCoordinate 2,
+        8 ;
+    :hasID "31" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_34 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 2 ;
+    :CoordinateY 9 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_30,
+        :space_31,
+        :space_32,
+        :space_33,
+        :space_35,
+        :space_38,
+        :space_39,
+        :space_40 ;
+    :diagonalAdjacentTo :space_30,
+        :space_32,
+        :space_38,
+        :space_40 ;
+    :edgeAdjacentTo :space_31,
+        :space_33,
+        :space_35,
+        :space_39 ;
+    :hasCoordinate 2,
+        9 ;
+    :hasID "34" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_35 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 9 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_29,
+        :space_30,
+        :space_31,
+        :space_34,
+        :space_36,
+        :space_37,
+        :space_38,
+        :space_39 ;
+    :diagonalAdjacentTo :space_29,
+        :space_31,
+        :space_37,
+        :space_39 ;
+    :edgeAdjacentTo :space_30,
+        :space_34,
+        :space_36,
+        :space_38 ;
+    :hasCoordinate 2,
+        3,
+        9 ;
+    :hasID "35" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_14 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 4 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_10,
+        :space_11,
+        :space_12,
+        :space_13,
+        :space_15,
+        :space_18,
+        :space_19,
+        :space_20,
+        :space_21 ;
+    :diagonalAdjacentTo :space_10,
+        :space_12,
+        :space_18,
+        :space_20,
+        :space_21 ;
+    :edgeAdjacentTo :space_11,
+        :space_13,
+        :space_15,
+        :space_19 ;
+    :hasCoordinate 2,
+        3,
+        4 ;
+    :hasID "14" ;
+    :hasSize "1*1" ;
+    :isTraversable false ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:space_22 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 3 ;
+    :CoordinateY 6 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_18,
+        :space_19,
+        :space_20,
+        :space_21,
+        :space_23,
+        :space_26,
+        :space_27,
+        :space_28 ;
+    :diagonalAdjacentTo :space_18,
+        :space_20,
+        :space_21,
+        :space_26,
+        :space_28 ;
+    :edgeAdjacentTo :space_19,
+        :space_21,
+        :space_23,
+        :space_27 ;
+    :hasCoordinate 2,
+        3,
+        6 ;
+    :hasID "22" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+:DistanceRecord a owl:Class .
+
+:space_16 a owl:NamedIndividual,
+        ns3:Building,
+        ns3:Space,
+        ns3:Zone ;
+    :CoordinateX 1 ;
+    :CoordinateY 4 ;
+    :CoordinateZ 2 ;
+    :adjacentTo :space_09,
+        :space_10,
+        :space_15,
+        :space_17,
+        :space_18 ;
+    :diagonalAdjacentTo :space_10,
+        :space_18 ;
+    :edgeAdjacentTo :space_09,
+        :space_15,
+        :space_17 ;
+    :hasCoordinate 1,
+        2,
+        4 ;
+    :hasID "16" ;
+    :hasSize "1*1" ;
+    :isTraversable true ;
+    ns3:containsZone :Level2 ;
+    ns3:hasStorey :Level2 .
+
+ns3:Space a owl:Class ;
+    rdfs:subClassOf ns3:Building,
+        ns3:Zone .
+
+ns3:Building a owl:Class ;
+    rdfs:subClassOf ns3:Zone .
+
+ns3:Zone a owl:Class .
+
+:Level2 a owl:NamedIndividual,
+        ns3:Storey,
+        ns3:Zone .
+
+[] a ns1:Imp ;
+    rdfs:label "Rule A" ;
+    ns2:isRuleEnabled true ;
+    rdfs:comment "Candidate space generation" ;
+    ns1:body [ a ns1:AtomList ;
+            rdf:first [ a ns1:ClassAtom ;
+                    ns1:argument1 :r ;
+                    ns1:classPredicate <http://www.semanticweb.org/xinichai/ontologies/2026/Bos/Robot> ] ;
+            rdf:rest [ a ns1:AtomList ;
+                    rdf:first [ a ns1:IndividualPropertyAtom ;
+                            ns1:argument1 :r ;
+                            ns1:argument2 :s ;
+                            ns1:propertyPredicate brick:isLocatedAt ] ;
+                    rdf:rest [ a ns1:AtomList ;
+                            rdf:first [ a ns1:IndividualPropertyAtom ;
+                                    ns1:argument1 :s ;
+                                    ns1:argument2 :n ;
+                                    ns1:propertyPredicate :edgeAdjacentTo ] ;
+                            rdf:rest () ] ] ] ;
+    ns1:head [ a ns1:AtomList ;
+            rdf:first [ a ns1:IndividualPropertyAtom ;
+                    ns1:argument1 :r ;
+                    ns1:argument2 :n ;
+                    ns1:propertyPredicate :candidateSpace ] ;
+            rdf:rest () ] .
+
+[] a ns1:Imp ;
+    rdfs:label "Rule C" ;
+    ns2:isRuleEnabled true ;
+    rdfs:comment "Target space filtering" ;
+    ns1:body [ a ns1:AtomList ;
+            rdf:first [ a ns1:IndividualPropertyAtom ;
+                    ns1:argument1 :r ;
+                    ns1:argument2 :n ;
+                    ns1:propertyPredicate :traversableCandidate ] ;
+            rdf:rest [ a ns1:AtomList ;
+                    rdf:first [ a ns1:IndividualPropertyAtom ;
+                            ns1:argument1 :r ;
+                            ns1:argument2 :s ;
+                            ns1:propertyPredicate brick:isLocatedAt ] ;
+                    rdf:rest [ a ns1:AtomList ;
+                            rdf:first [ a ns1:IndividualPropertyAtom ;
+                                    ns1:argument1 :r ;
+                                    ns1:argument2 :g ;
+                                    ns1:propertyPredicate :hasTarget ] ;
+                            rdf:rest [ a ns1:AtomList ;
+                                    rdf:first [ a ns1:ClassAtom ;
+                                            ns1:argument1 :ds ;
+                                            ns1:classPredicate :DistanceRecord ] ;
+                                    rdf:rest [ a ns1:AtomList ;
+                                            rdf:first [ a ns1:IndividualPropertyAtom ;
+                                                    ns1:argument1 :ds ;
+                                                    ns1:argument2 :g ;
+                                                    ns1:propertyPredicate :distanceForGoal ] ;
+                                            rdf:rest [ a ns1:AtomList ;
+                                                    rdf:first [ a ns1:IndividualPropertyAtom ;
+                                                            ns1:argument1 :ds ;
+                                                            ns1:argument2 :s ;
+                                                            ns1:propertyPredicate :distanceAtSpace ] ;
+                                                    rdf:rest [ a ns1:AtomList ;
+                                                            rdf:first [ a ns1:DatavaluedPropertyAtom ;
+                                                                    ns1:argument1 :ds ;
+                                                                    ns1:argument2 :d1 ;
+                                                                    ns1:propertyPredicate :distanceValue ] ;
+                                                            rdf:rest [ a ns1:AtomList ;
+                                                                    rdf:first [ a ns1:ClassAtom ;
+                                                                            ns1:argument1 :dn ;
+                                                                            ns1:classPredicate :DistanceRecord ] ;
+                                                                    rdf:rest [ a ns1:AtomList ;
+                                                                            rdf:first [ a ns1:IndividualPropertyAtom ;
+                                                                                    ns1:argument1 :dn ;
+                                                                                    ns1:argument2 :g ;
+                                                                                    ns1:propertyPredicate :distanceForGoal ] ;
+                                                                            rdf:rest [ a ns1:AtomList ;
+                                                                                    rdf:first [ a ns1:IndividualPropertyAtom ;
+                                                                                            ns1:argument1 :dn ;
+                                                                                            ns1:argument2 :n ;
+                                                                                            ns1:propertyPredicate :distanceAtSpace ] ;
+                                                                                    rdf:rest [ a ns1:AtomList ;
+                                                                                            rdf:first [ a ns1:DatavaluedPropertyAtom ;
+                                                                                                    ns1:argument1 :dn ;
+                                                                                                    ns1:argument2 :d2 ;
+                                                                                                    ns1:propertyPredicate :distanceValue ] ;
+                                                                                            rdf:rest [ a ns1:AtomList ;
+                                                                                                    rdf:first [ a ns1:BuiltinAtom ;
+                                                                                                            ns1:arguments ( :d2 :d1 ) ;
+                                                                                                            ns1:builtin <http://www.w3.org/2003/11/swrlb#lessThan> ] ;
+                                                                                                    rdf:rest () ] ] ] ] ] ] ] ] ] ] ] ] ;
+    ns1:head [ a ns1:AtomList ;
+            rdf:first [ a ns1:IndividualPropertyAtom ;
+                    ns1:argument1 :r ;
+                    ns1:argument2 :n ;
+                    ns1:propertyPredicate :goalDirectedCandidate ] ;
+            rdf:rest () ] .
+
+[] a ns1:Imp ;
+    rdfs:label "Rule B" ;
+    ns2:isRuleEnabled true ;
+    rdfs:comment "traversable space filtering" ;
+    ns1:body [ a ns1:AtomList ;
+            rdf:first [ a ns1:IndividualPropertyAtom ;
+                    ns1:argument1 :r ;
+                    ns1:argument2 :n ;
+                    ns1:propertyPredicate :candidateSpace ] ;
+            rdf:rest [ a ns1:AtomList ;
+                    rdf:first [ a ns1:DatavaluedPropertyAtom ;
+                            ns1:argument1 :n ;
+                            ns1:argument2 true ;
+                            ns1:propertyPredicate :isTraversable ] ;
+                    rdf:rest () ] ] ;
+    ns1:head [ a ns1:AtomList ;
+            rdf:first [ a ns1:IndividualPropertyAtom ;
+                    ns1:argument1 :r ;
+                    ns1:argument2 :n ;
+                    ns1:propertyPredicate :traversableCandidate ] ;
+            rdf:rest () ] .
+

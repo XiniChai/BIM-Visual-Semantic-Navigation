@@ -1,0 +1,5 @@
+﻿Model,Total_Samples,Correct_Samples,Error_Samples,Accuracy_Percent
+DenseNet121,2592,960,1632,37.04
+ResNet50,2592,661,1931,25.5
+ResNet101,2592,787,1805,30.36
+EfficientNet-B4,2592,783,1809,30.21

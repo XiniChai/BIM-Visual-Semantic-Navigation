@@ -1,0 +1,8 @@
+﻿Stage,Time_seconds
+TTL loading,0.112656
+Static graph construction,0.000266
+Dijkstra for unique targets,0.001306
+DistanceRecord generation and stale-output cleanup,0.040087
+TTL serialization,0.164841
+Total Graph script runtime,0.349452
+Average Graph runtime per task,0.000402

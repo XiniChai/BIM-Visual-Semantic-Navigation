@@ -1,0 +1,2 @@
+﻿robot_id,current_space,target_space,candidate_space,edge_weight_m,candidate_distance_to_goal_m
+Robot_1,space_01,space_16,space_08,1.0,2.0

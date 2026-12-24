@@ -1,0 +1,4 @@
+﻿method,total_groups,correct_groups,incorrect_groups,accuracy
+Majority Voting,8,5,3,0.625
+Confidence-weighted Voting,8,5,3,0.625
+Probability Averaging,8,5,3,0.625

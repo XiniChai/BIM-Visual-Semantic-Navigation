@@ -1,0 +1,35 @@
+
+# PyTorch with CUDA 12.1
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.0+cu121
+torchvision==0.18.0+cu121
+
+# CNN Models
+timm==1.0.15
+
+# Image Processing
+numpy==1.26.4
+Pillow
+opencv-python==4.11.0.86
+
+# Data Processing
+pandas==2.2.3
+openpyxl
+scipy==1.14.1
+
+# Model Evaluation
+scikit-learn==1.5.2
+
+# Visualization
+matplotlib==3.9.3
+seaborn==0.13.2
+
+# Training Monitoring
+tensorboard==2.18.0
+tqdm==4.67.1
+
+# Semantic and Ontology Data Processing
+rdflib==7.1.4
+
+# Configuration
+PyYAML

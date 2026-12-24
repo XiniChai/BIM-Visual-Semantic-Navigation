@@ -1,0 +1,35 @@
+Rule A
+
+Robot(?r) ^
+isLocatedAt(?r, ?s) ^
+edgeAdjacentTo(?s, ?n)
+->
+candidateSpace(?r, ?n)
+
+Rule B
+
+candidateSpace(?r, ?n) ^
+isTraversable(?n, true)
+->
+traversableCandidate(?r, ?n)
+
+Rule C
+
+traversableCandidate(?r, ?n) ^
+isLocatedAt(?r, ?s) ^
+hasTarget(?r, ?g) ^
+
+DistanceRecord(?ds) ^
+distanceForGoal(?ds, ?g) ^
+distanceAtSpace(?ds, ?s) ^
+distanceValue(?ds, ?d1) ^
+
+DistanceRecord(?dn) ^
+distanceForGoal(?dn, ?g) ^
+distanceAtSpace(?dn, ?n) ^
+distanceValue(?dn, ?d2) ^
+
+swrlb:lessThan(?d2, ?d1)
+
+->
+goalDirectedCandidate(?r, ?n)

@@ -1,0 +1,2 @@
+backbone,accuracy,macro_precision,macro_recall,macro_f1
+efficientnet_b4,0.3020833333333333,0.3229903851968767,0.3020833333333333,0.3052586464861309

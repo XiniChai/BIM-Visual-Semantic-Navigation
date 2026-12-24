@@ -1,0 +1,1376 @@
+{
+  "metadata": {
+    "description": "BIM spatial unit properties and adjacency relationships for Level2.",
+    "level": "Level2",
+    "coordinate_format": "[x, y, z]",
+    "spatial_unit_size": "1*1",
+    "node_count": 40,
+    "undirected_adjacency_pair_count": 120,
+    "adjacency_semantics": "The edges represent the adjacentTo relationships supplied in the spatial property table. They do not, by themselves, indicate that every pair is traversable.",
+    "navigation_note": "Traversability and navigation edge weights should be defined separately according to the navigation graph used in the experiments."
+  },
+  "nodes": [
+    {
+      "space_id": "space_01",
+      "hasID": 1,
+      "hasCoordinate": [
+        1,
+        1,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_02",
+        "space_07",
+        "space_08"
+      ]
+    },
+    {
+      "space_id": "space_02",
+      "hasID": 2,
+      "hasCoordinate": [
+        2,
+        1,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_01",
+        "space_03",
+        "space_06",
+        "space_07",
+        "space_08"
+      ]
+    },
+    {
+      "space_id": "space_03",
+      "hasID": 3,
+      "hasCoordinate": [
+        3,
+        1,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_02",
+        "space_04",
+        "space_05",
+        "space_06",
+        "space_07"
+      ]
+    },
+    {
+      "space_id": "space_04",
+      "hasID": 4,
+      "hasCoordinate": [
+        4,
+        1,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_03",
+        "space_05",
+        "space_06"
+      ]
+    },
+    {
+      "space_id": "space_05",
+      "hasID": 5,
+      "hasCoordinate": [
+        4,
+        2,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_03",
+        "space_04",
+        "space_06",
+        "space_11",
+        "space_12"
+      ]
+    },
+    {
+      "space_id": "space_06",
+      "hasID": 6,
+      "hasCoordinate": [
+        3,
+        2,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_02",
+        "space_03",
+        "space_04",
+        "space_05",
+        "space_07",
+        "space_10",
+        "space_11",
+        "space_12"
+      ]
+    },
+    {
+      "space_id": "space_07",
+      "hasID": 7,
+      "hasCoordinate": [
+        2,
+        2,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_01",
+        "space_02",
+        "space_03",
+        "space_06",
+        "space_08",
+        "space_09",
+        "space_10",
+        "space_11"
+      ]
+    },
+    {
+      "space_id": "space_08",
+      "hasID": 8,
+      "hasCoordinate": [
+        1,
+        2,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_01",
+        "space_02",
+        "space_07",
+        "space_09",
+        "space_10"
+      ]
+    },
+    {
+      "space_id": "space_09",
+      "hasID": 9,
+      "hasCoordinate": [
+        1,
+        3,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_07",
+        "space_08",
+        "space_10",
+        "space_15",
+        "space_16"
+      ]
+    },
+    {
+      "space_id": "space_10",
+      "hasID": 10,
+      "hasCoordinate": [
+        2,
+        3,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_06",
+        "space_07",
+        "space_08",
+        "space_09",
+        "space_11",
+        "space_14",
+        "space_15",
+        "space_16"
+      ]
+    },
+    {
+      "space_id": "space_11",
+      "hasID": 11,
+      "hasCoordinate": [
+        3,
+        3,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_05",
+        "space_06",
+        "space_07",
+        "space_10",
+        "space_12",
+        "space_13",
+        "space_14",
+        "space_15"
+      ]
+    },
+    {
+      "space_id": "space_12",
+      "hasID": 12,
+      "hasCoordinate": [
+        4,
+        3,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_05",
+        "space_06",
+        "space_11",
+        "space_13",
+        "space_14"
+      ]
+    },
+    {
+      "space_id": "space_13",
+      "hasID": 13,
+      "hasCoordinate": [
+        4,
+        4,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_11",
+        "space_12",
+        "space_14",
+        "space_19",
+        "space_20"
+      ]
+    },
+    {
+      "space_id": "space_14",
+      "hasID": 14,
+      "hasCoordinate": [
+        3,
+        4,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_10",
+        "space_11",
+        "space_12",
+        "space_13",
+        "space_15",
+        "space_18",
+        "space_19",
+        "space_20"
+      ]
+    },
+    {
+      "space_id": "space_15",
+      "hasID": 15,
+      "hasCoordinate": [
+        2,
+        4,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_09",
+        "space_10",
+        "space_11",
+        "space_14",
+        "space_16",
+        "space_17",
+        "space_18",
+        "space_19"
+      ]
+    },
+    {
+      "space_id": "space_16",
+      "hasID": 16,
+      "hasCoordinate": [
+        1,
+        4,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_09",
+        "space_10",
+        "space_15",
+        "space_17",
+        "space_18"
+      ]
+    },
+    {
+      "space_id": "space_17",
+      "hasID": 17,
+      "hasCoordinate": [
+        1,
+        5,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_15",
+        "space_16",
+        "space_18",
+        "space_23",
+        "space_24"
+      ]
+    },
+    {
+      "space_id": "space_18",
+      "hasID": 18,
+      "hasCoordinate": [
+        2,
+        5,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_14",
+        "space_15",
+        "space_16",
+        "space_17",
+        "space_19",
+        "space_22",
+        "space_23",
+        "space_24"
+      ]
+    },
+    {
+      "space_id": "space_19",
+      "hasID": 19,
+      "hasCoordinate": [
+        3,
+        5,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_13",
+        "space_14",
+        "space_15",
+        "space_18",
+        "space_20",
+        "space_21",
+        "space_22",
+        "space_23"
+      ]
+    },
+    {
+      "space_id": "space_20",
+      "hasID": 20,
+      "hasCoordinate": [
+        4,
+        5,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_13",
+        "space_14",
+        "space_19",
+        "space_21",
+        "space_22"
+      ]
+    },
+    {
+      "space_id": "space_21",
+      "hasID": 21,
+      "hasCoordinate": [
+        4,
+        6,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_19",
+        "space_20",
+        "space_22",
+        "space_27",
+        "space_28"
+      ]
+    },
+    {
+      "space_id": "space_22",
+      "hasID": 22,
+      "hasCoordinate": [
+        3,
+        6,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_18",
+        "space_19",
+        "space_20",
+        "space_21",
+        "space_23",
+        "space_26",
+        "space_27",
+        "space_28"
+      ]
+    },
+    {
+      "space_id": "space_23",
+      "hasID": 23,
+      "hasCoordinate": [
+        2,
+        6,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_17",
+        "space_18",
+        "space_19",
+        "space_22",
+        "space_24",
+        "space_25",
+        "space_26",
+        "space_27"
+      ]
+    },
+    {
+      "space_id": "space_24",
+      "hasID": 24,
+      "hasCoordinate": [
+        1,
+        6,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_17",
+        "space_18",
+        "space_23",
+        "space_25",
+        "space_26"
+      ]
+    },
+    {
+      "space_id": "space_25",
+      "hasID": 25,
+      "hasCoordinate": [
+        1,
+        7,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_23",
+        "space_24",
+        "space_26",
+        "space_31",
+        "space_32"
+      ]
+    },
+    {
+      "space_id": "space_26",
+      "hasID": 26,
+      "hasCoordinate": [
+        2,
+        7,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_22",
+        "space_23",
+        "space_24",
+        "space_25",
+        "space_27",
+        "space_30",
+        "space_31",
+        "space_32"
+      ]
+    },
+    {
+      "space_id": "space_27",
+      "hasID": 27,
+      "hasCoordinate": [
+        3,
+        7,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_21",
+        "space_22",
+        "space_23",
+        "space_26",
+        "space_28",
+        "space_29",
+        "space_30",
+        "space_31"
+      ]
+    },
+    {
+      "space_id": "space_28",
+      "hasID": 28,
+      "hasCoordinate": [
+        4,
+        7,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_21",
+        "space_22",
+        "space_27",
+        "space_29",
+        "space_30"
+      ]
+    },
+    {
+      "space_id": "space_29",
+      "hasID": 29,
+      "hasCoordinate": [
+        4,
+        8,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_27",
+        "space_28",
+        "space_30",
+        "space_35",
+        "space_36"
+      ]
+    },
+    {
+      "space_id": "space_30",
+      "hasID": 30,
+      "hasCoordinate": [
+        3,
+        8,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_26",
+        "space_27",
+        "space_28",
+        "space_29",
+        "space_31",
+        "space_34",
+        "space_35",
+        "space_36"
+      ]
+    },
+    {
+      "space_id": "space_31",
+      "hasID": 31,
+      "hasCoordinate": [
+        2,
+        8,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_25",
+        "space_26",
+        "space_27",
+        "space_30",
+        "space_32",
+        "space_33",
+        "space_34",
+        "space_35"
+      ]
+    },
+    {
+      "space_id": "space_32",
+      "hasID": 32,
+      "hasCoordinate": [
+        1,
+        8,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_25",
+        "space_26",
+        "space_31",
+        "space_33",
+        "space_34"
+      ]
+    },
+    {
+      "space_id": "space_33",
+      "hasID": 33,
+      "hasCoordinate": [
+        1,
+        9,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_31",
+        "space_32",
+        "space_34",
+        "space_39",
+        "space_40"
+      ]
+    },
+    {
+      "space_id": "space_34",
+      "hasID": 34,
+      "hasCoordinate": [
+        2,
+        9,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_30",
+        "space_31",
+        "space_32",
+        "space_33",
+        "space_35",
+        "space_38",
+        "space_39",
+        "space_40"
+      ]
+    },
+    {
+      "space_id": "space_35",
+      "hasID": 35,
+      "hasCoordinate": [
+        3,
+        9,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_29",
+        "space_30",
+        "space_31",
+        "space_34",
+        "space_36",
+        "space_37",
+        "space_38",
+        "space_39"
+      ]
+    },
+    {
+      "space_id": "space_36",
+      "hasID": 36,
+      "hasCoordinate": [
+        4,
+        9,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_29",
+        "space_30",
+        "space_35",
+        "space_37",
+        "space_38"
+      ]
+    },
+    {
+      "space_id": "space_37",
+      "hasID": 37,
+      "hasCoordinate": [
+        4,
+        10,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_35",
+        "space_36",
+        "space_38"
+      ]
+    },
+    {
+      "space_id": "space_38",
+      "hasID": 38,
+      "hasCoordinate": [
+        3,
+        10,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_34",
+        "space_35",
+        "space_36",
+        "space_37",
+        "space_39"
+      ]
+    },
+    {
+      "space_id": "space_39",
+      "hasID": 39,
+      "hasCoordinate": [
+        2,
+        10,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_33",
+        "space_34",
+        "space_35",
+        "space_38",
+        "space_40"
+      ]
+    },
+    {
+      "space_id": "space_40",
+      "hasID": 40,
+      "hasCoordinate": [
+        1,
+        10,
+        2
+      ],
+      "isLocatedAt": "Level2",
+      "hasSize": "1*1",
+      "adjacentTo": [
+        "space_33",
+        "space_34",
+        "space_39"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "space_01",
+      "target": "space_02",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_01",
+      "target": "space_07",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_01",
+      "target": "space_08",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_02",
+      "target": "space_03",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_02",
+      "target": "space_06",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_02",
+      "target": "space_07",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_02",
+      "target": "space_08",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_03",
+      "target": "space_04",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_03",
+      "target": "space_05",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_03",
+      "target": "space_06",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_03",
+      "target": "space_07",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_04",
+      "target": "space_05",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_04",
+      "target": "space_06",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_05",
+      "target": "space_06",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_05",
+      "target": "space_11",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_05",
+      "target": "space_12",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_06",
+      "target": "space_07",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_06",
+      "target": "space_10",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_06",
+      "target": "space_11",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_06",
+      "target": "space_12",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_07",
+      "target": "space_08",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_07",
+      "target": "space_09",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_07",
+      "target": "space_10",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_07",
+      "target": "space_11",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_08",
+      "target": "space_09",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_08",
+      "target": "space_10",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_09",
+      "target": "space_10",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_09",
+      "target": "space_15",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_09",
+      "target": "space_16",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_10",
+      "target": "space_11",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_10",
+      "target": "space_14",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_10",
+      "target": "space_15",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_10",
+      "target": "space_16",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_11",
+      "target": "space_12",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_11",
+      "target": "space_13",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_11",
+      "target": "space_14",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_11",
+      "target": "space_15",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_12",
+      "target": "space_13",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_12",
+      "target": "space_14",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_13",
+      "target": "space_14",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_13",
+      "target": "space_19",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_13",
+      "target": "space_20",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_14",
+      "target": "space_15",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_14",
+      "target": "space_18",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_14",
+      "target": "space_19",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_14",
+      "target": "space_20",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_15",
+      "target": "space_16",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_15",
+      "target": "space_17",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_15",
+      "target": "space_18",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_15",
+      "target": "space_19",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_16",
+      "target": "space_17",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_16",
+      "target": "space_18",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_17",
+      "target": "space_18",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_17",
+      "target": "space_23",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_17",
+      "target": "space_24",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_18",
+      "target": "space_19",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_18",
+      "target": "space_22",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_18",
+      "target": "space_23",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_18",
+      "target": "space_24",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_19",
+      "target": "space_20",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_19",
+      "target": "space_21",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_19",
+      "target": "space_22",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_19",
+      "target": "space_23",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_20",
+      "target": "space_21",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_20",
+      "target": "space_22",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_21",
+      "target": "space_22",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_21",
+      "target": "space_27",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_21",
+      "target": "space_28",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_22",
+      "target": "space_23",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_22",
+      "target": "space_26",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_22",
+      "target": "space_27",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_22",
+      "target": "space_28",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_23",
+      "target": "space_24",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_23",
+      "target": "space_25",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_23",
+      "target": "space_26",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_23",
+      "target": "space_27",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_24",
+      "target": "space_25",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_24",
+      "target": "space_26",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_25",
+      "target": "space_26",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_25",
+      "target": "space_31",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_25",
+      "target": "space_32",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_26",
+      "target": "space_27",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_26",
+      "target": "space_30",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_26",
+      "target": "space_31",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_26",
+      "target": "space_32",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_27",
+      "target": "space_28",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_27",
+      "target": "space_29",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_27",
+      "target": "space_30",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_27",
+      "target": "space_31",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_28",
+      "target": "space_29",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_28",
+      "target": "space_30",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_29",
+      "target": "space_30",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_29",
+      "target": "space_35",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_29",
+      "target": "space_36",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_30",
+      "target": "space_31",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_30",
+      "target": "space_34",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_30",
+      "target": "space_35",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_30",
+      "target": "space_36",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_31",
+      "target": "space_32",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_31",
+      "target": "space_33",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_31",
+      "target": "space_34",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_31",
+      "target": "space_35",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_32",
+      "target": "space_33",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_32",
+      "target": "space_34",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_33",
+      "target": "space_34",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_33",
+      "target": "space_39",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_33",
+      "target": "space_40",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_34",
+      "target": "space_35",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_34",
+      "target": "space_38",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_34",
+      "target": "space_39",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_34",
+      "target": "space_40",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_35",
+      "target": "space_36",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_35",
+      "target": "space_37",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_35",
+      "target": "space_38",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_35",
+      "target": "space_39",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_36",
+      "target": "space_37",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_36",
+      "target": "space_38",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_37",
+      "target": "space_38",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_38",
+      "target": "space_39",
+      "relation": "adjacentTo"
+    },
+    {
+      "source": "space_39",
+      "target": "space_40",
+      "relation": "adjacentTo"
+    }
+  ]
+}
